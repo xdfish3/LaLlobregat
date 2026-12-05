@@ -1,5 +1,41 @@
 [
   {
+    "id": "calendar-6jebuk5pmvsfesstnr7mnf86k6-google-com-2026-12-05-15-00-00-000-",
+    "day": "05",
+    "month": "DES.",
+    "dateTime": "2026-12-05T15:00:00.000Z",
+    "title": "Sarau-Artés",
+    "place": "Artés · Pavelló Municipal",
+    "town": "Artés",
+    "time": "16.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NmplYnVrNXBtdnNmZXNzdG5yN21uZjg2azYgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2026-12",
+    "monthLabel": "Desembre 2026",
+    "mapPosition": {
+      "left": "50.90%",
+      "top": "45.22%"
+    }
+  },
+  {
+    "id": "calendar-0dlt2bip1638g48tq8e2v3iheo-google-com-2026-12-05-10-30-00-000-",
+    "day": "05",
+    "month": "DES.",
+    "dateTime": "2026-12-05T10:30:00.000Z",
+    "title": "Concurs Colles-Artés",
+    "place": "Artés · Pavelló Municipal",
+    "town": "Artés",
+    "time": "11.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MGRsdDJiaXAxNjM4ZzQ4dHE4ZTJ2M2loZW8gbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2026-12",
+    "monthLabel": "Desembre 2026",
+    "mapPosition": {
+      "left": "50.90%",
+      "top": "45.22%"
+    }
+  },
+  {
     "id": "calendar-1gi81qvijmusa05fnsguoie07i-google-com-2026-11-29-15-30-00-000-",
     "day": "29",
     "month": "NOV.",

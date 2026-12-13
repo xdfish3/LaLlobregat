@@ -1,5 +1,41 @@
 [
   {
+    "id": "calendar-22b5bo8n2885a0oasp0fojqk6q-google-com-2026-12-13-15-30-00-000-",
+    "day": "13",
+    "month": "DES.",
+    "dateTime": "2026-12-13T15:30:00.000Z",
+    "title": "Doble Ballada-Les Preses",
+    "place": "Les Preses · Centre Cultural De Les Preses",
+    "town": "Les Preses",
+    "time": "16.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MjJiNWJvOG4yODg1YTBvYXNwMGZvanFrNnEgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2026-12",
+    "monthLabel": "Desembre 2026",
+    "mapPosition": {
+      "left": "62.88%",
+      "top": "32.75%"
+    }
+  },
+  {
+    "id": "calendar-6go3adj5c9j3cb9k70pmcb9k75j32bb265hj4bb6corj8e1lcgrm4dr4c4-google-com-2026-12-13-11-00-00-000-",
+    "day": "13",
+    "month": "DES.",
+    "dateTime": "2026-12-13T11:00:00.000Z",
+    "title": "Ballada-El Vendrell",
+    "place": "El Vendrell · Plaça Nova",
+    "town": "El Vendrell",
+    "time": "12.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NmdvM2FkajVjOWozY2I5azcwcG1jYjlrNzVqMzJiYjI2NWhqNGJiNmNvcmo4ZTFsY2dybTRkcjRjNCBsYWxsb2JyZWdhdEBnbWFpbC5jb20",
+    "monthKey": "2026-12",
+    "monthLabel": "Desembre 2026",
+    "mapPosition": {
+      "left": "41.42%",
+      "top": "65.27%"
+    }
+  },
+  {
     "id": "calendar-044n39dvavcmvetgvi68c2ojdf-google-com-2026-12-12-15-30-00-000-",
     "day": "12",
     "month": "DES.",

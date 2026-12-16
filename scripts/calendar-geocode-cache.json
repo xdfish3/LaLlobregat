@@ -3196,5 +3196,23 @@
   "Lleida": {
     "lat": 41.6147605,
     "lon": 0.6267842
-  }
+  },
+  "Avinguda de Pau Casals, 16, 08755 Castellbisbal, Barcelona, Espanya": {
+    "lat": 41.4756626,
+    "lon": 1.9827336
+  },
+  "Ballada, Catalunya": null,
+  "Ballada": {
+    "lat": 42.4848742,
+    "lon": 1.9373384
+  },
+  "CONCERT LA LLOBREGAT I ELS MELT, Catalunya": null,
+  "CONCERT LA LLOBREGAT I ELS MELT": null,
+  "Masia Can Rodon - Restaurant a Cabrera de Mar, Av. Pare Jaume Català, 19, 08349 Cabrera de Mar, Barcelona, Espanya": null,
+  "CONCERT CORALS, Catalunya": null,
+  "CONCERT CORALS": null,
+  "Concurs Colles, Catalunya": null,
+  "Concurs Colles": null,
+  "CONCERT BARÍTON, Catalunya": null,
+  "CONCERT BARÍTON": null
 }

@@ -1,5 +1,23 @@
 [
   {
+    "id": "calendar-60s36c366dj36bb661i3ib9k6koj0b9ocgpm6b9m6hgmcp9mc9hjco9l74-google-com-2026-12-19-17-00-00-000-",
+    "day": "19",
+    "month": "DES.",
+    "dateTime": "2026-12-19T17:00:00.000Z",
+    "title": "CONCERT MÈLT-Martorell",
+    "place": "Martorell · Centre de Martorell El Progrés",
+    "town": "Martorell",
+    "time": "18.00 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=NjBzMzZjMzY2ZGozNmJiNjYxaTNpYjlrNmtvajBiOW9jZ3BtNmI5bTZoZ21jcDltYzloamNvOWw3NCBsYWxsb2JyZWdhdEBnbWFpbC5jb20",
+    "monthKey": "2026-12",
+    "monthLabel": "Desembre 2026",
+    "mapPosition": {
+      "left": "50.87%",
+      "top": "56.10%"
+    }
+  },
+  {
     "id": "calendar-6h8oled84s94r43fuk6gu7a6pb-google-com-2026-12-18-19-30-00-000-",
     "day": "18",
     "month": "DES.",

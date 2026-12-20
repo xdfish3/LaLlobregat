@@ -1,5 +1,23 @@
 [
   {
+    "id": "calendar-0575lglu5tasak9a9ori8sqtts-google-com-2026-12-20-17-30-00-000-",
+    "day": "20",
+    "month": "DES.",
+    "dateTime": "2026-12-20T17:30:00.000Z",
+    "title": "CONCERTÀS-Calella",
+    "place": "Calella · Sala Mozart",
+    "town": "Calella",
+    "time": "18.30 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=MDU3NWxnbHU1dGFzYWs5YTlvcmk4c3F0dHMgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2026-12",
+    "monthLabel": "Desembre 2026",
+    "mapPosition": {
+      "left": "68.80%",
+      "top": "50.30%"
+    }
+  },
+  {
     "id": "calendar-60s36c366dj36bb661i3ib9k6koj0b9ocgpm6b9m6hgmcp9mc9hjco9l74-google-com-2026-12-19-17-00-00-000-",
     "day": "19",
     "month": "DES.",

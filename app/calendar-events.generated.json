@@ -180,14 +180,14 @@
     }
   },
   {
-    "id": "calendar-12bbc9e3vm58rjf1th189lgmcl-google-com-2027-01-01-17-00-00-000-",
+    "id": "calendar-12bbc9e3vm58rjf1th189lgmcl-google-com-2027-01-01-18-00-00-000-",
     "day": "01",
     "month": "GEN.",
-    "dateTime": "2027-01-01T17:00:00.000Z",
+    "dateTime": "2027-01-01T18:00:00.000Z",
     "title": "Castellbisbal - CONCERT",
     "place": "CONCERT · Avinguda de Pau Casals",
     "town": "CONCERT",
-    "time": "18.00 h",
+    "time": "19.00 h",
     "type": "Concert",
     "source": "https://calendar.google.com/calendar/event?eid=MTJiYmM5ZTN2bTU4cmpmMXRoMTg5bGdtY2wgbGFsbG9icmVnYXRAZ21haWwuY29t",
     "monthKey": "2027-01",
@@ -1336,17 +1336,17 @@
     "day": "04",
     "month": "JUNY",
     "dateTime": "2027-06-04T19:30:00.000Z",
-    "title": "Calella - Ballada",
-    "place": "Ballada · Plaça de l'Ajuntament",
-    "town": "Ballada",
+    "title": "Calella - Ballada (APLEC)",
+    "place": "Ballada (APLEC) · Plaça de l'Ajuntament",
+    "town": "Ballada (APLEC)",
     "time": "21.30 h",
     "type": "Sardanes",
     "source": "https://calendar.google.com/calendar/event?eid=NTRiNHU0ZXRjNjdsMm1oYzliaHA0ajI1MDQgbGFsbG9icmVnYXRAZ21haWwuY29t",
     "monthKey": "2027-06",
     "monthLabel": "Juny 2027",
     "mapPosition": {
-      "left": "49.21%",
-      "top": "22.16%"
+      "left": "0%",
+      "top": "0%"
     }
   },
   {
@@ -1354,17 +1354,17 @@
     "day": "05",
     "month": "JUNY",
     "dateTime": "2027-06-05T20:00:00.000Z",
-    "title": "Calella - Ballada",
-    "place": "Ballada · passeig Puigvert",
-    "town": "Ballada",
+    "title": "Calella - Ballada (APLEC)",
+    "place": "Ballada (APLEC) · passeig Puigvert",
+    "town": "Ballada (APLEC)",
     "time": "22.00 h",
     "type": "Sardanes",
     "source": "https://calendar.google.com/calendar/event?eid=MTY4Y2doaTN1NnVqZHRrN2gwaDNiZmFwcWMgbGFsbG9icmVnYXRAZ21haWwuY29t",
     "monthKey": "2027-06",
     "monthLabel": "Juny 2027",
     "mapPosition": {
-      "left": "49.21%",
-      "top": "22.16%"
+      "left": "0%",
+      "top": "0%"
     }
   },
   {
@@ -1401,6 +1401,276 @@
     "mapPosition": {
       "left": "54.48%",
       "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-1mhecf8l8pedfchd9cifp0focb-google-com-2027-06-12-15-30-00-000-",
+    "day": "12",
+    "month": "JUNY",
+    "dateTime": "2027-06-12T15:30:00.000Z",
+    "title": "Barcelona - Ballada",
+    "place": "Ballada · Avinguda de la Catedral",
+    "town": "Ballada",
+    "time": "17.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MW1oZWNmOGw4cGVkZmNoZDljaWZwMGZvY2IgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-7m2evpg10ekg5d00jpnmsk6ln3-google-com-2027-06-12-19-00-00-000-",
+    "day": "12",
+    "month": "JUNY",
+    "dateTime": "2027-06-12T19:00:00.000Z",
+    "title": "Arenys de Munt - APLEC",
+    "place": "APLEC · Plaça de l'Església",
+    "town": "APLEC",
+    "time": "21.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N20yZXZwZzEwZWtnNWQwMGpwbm1zazZsbjMgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-26ccbo76k74jld15l22aerqh1r-google-com-2027-06-13-09-00-00-000-",
+    "day": "13",
+    "month": "JUNY",
+    "dateTime": "2027-06-13T09:00:00.000Z",
+    "title": "Cornellà - APLEC",
+    "place": "APLEC · Parc de Can Mercader",
+    "town": "APLEC",
+    "time": "11.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MjZjY2JvNzZrNzRqbGQxNWwyMmFlcnFoMXIgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-466b3tteie1ir188028hglhffu-google-com-2027-06-13-14-00-00-000-",
+    "day": "13",
+    "month": "JUNY",
+    "dateTime": "2027-06-13T14:00:00.000Z",
+    "title": "Cornellà - APLEC",
+    "place": "APLEC · Parc de Can Mercader",
+    "town": "APLEC",
+    "time": "16.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NDY2YjN0dGVpZTFpcjE4ODAyOGhnbGhmZnUgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-05t4b26bkg85stkh4vqtkp5nbg-google-com-2027-06-18-19-30-00-000-",
+    "day": "18",
+    "month": "JUNY",
+    "dateTime": "2027-06-18T19:30:00.000Z",
+    "title": "Ridellots de la Sela - Ballada",
+    "place": "Ballada · Plaça de l'Església",
+    "town": "Ballada",
+    "time": "21.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MDV0NGIyNmJrZzg1c3RraDR2cXRrcDVuYmcgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-0mapn7f8d0lu2i8918m9hekrpr-google-com-2027-06-19-16-00-00-000-",
+    "day": "19",
+    "month": "JUNY",
+    "dateTime": "2027-06-19T16:00:00.000Z",
+    "title": "Barcelona - Ballada",
+    "place": "Ballada · Avinguda de la Catedral",
+    "town": "Ballada",
+    "time": "18.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MG1hcG43ZjhkMGx1Mmk4OTE4bTloZWtycHIgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-07phu3s4ba8ds1kls2ot4lm59c-google-com-2027-06-19-20-00-00-000-",
+    "day": "19",
+    "month": "JUNY",
+    "dateTime": "2027-06-19T20:00:00.000Z",
+    "title": "Mataró - APLEC",
+    "place": "APLEC · Pati del Cafè Nou",
+    "town": "APLEC",
+    "time": "22.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MDdwaHUzczRiYThkczFrbHMyb3Q0bG01OWMgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-2ilplgiukulfb91ca3mu95kd6f-google-com-2027-06-20-18-00-00-000-",
+    "day": "20",
+    "month": "JUNY",
+    "dateTime": "2027-06-20T18:00:00.000Z",
+    "title": "Olesa de Montserrat - CONCERT BARÍTON",
+    "place": "CONCERT BARÍTON · Santa Maria d'Olesa de Montserrat",
+    "town": "CONCERT BARÍTON",
+    "time": "20.00 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=MmlscGxnaXVrdWxmYjkxY2EzbXU5NWtkNmYgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  {
+    "id": "calendar-4jv9io5vr175a2tchc02vtk8hu-google-com-2027-06-24-09-30-00-000-",
+    "day": "24",
+    "month": "JUNY",
+    "dateTime": "2027-06-24T09:30:00.000Z",
+    "title": "Sant Joan Despí - Ballada",
+    "place": "Ballada · Plaça de l'Ermita",
+    "town": "Ballada",
+    "time": "11.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NGp2OWlvNXZyMTc1YTJ0Y2hjMDJ2dGs4aHUgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-466p6rqm54q1pevmb0d100hvvh-google-com-2027-06-24-16-00-00-000-",
+    "day": "24",
+    "month": "JUNY",
+    "dateTime": "2027-06-24T16:00:00.000Z",
+    "title": "La Gleva - APLEC",
+    "place": "APLEC · Jardins del Despujol",
+    "town": "APLEC",
+    "time": "18.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NDY2cDZycW01NHExcGV2bWIwZDEwMGh2dmggbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-5s83292vgjt56vfpfu5hupfp39-google-com-2027-06-24-20-00-00-000-",
+    "day": "24",
+    "month": "JUNY",
+    "dateTime": "2027-06-24T20:00:00.000Z",
+    "title": "Vilassar de Mar - Ballada",
+    "place": "Ballada · Plaça de l'Ajuntament",
+    "town": "Ballada",
+    "time": "22.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NXM4MzI5MnZnanQ1NnZmcGZ1NWh1cGZwMzkgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-72ouk5e971rrf1scop3mtm1gn1-google-com-2027-06-26-17-00-00-000-",
+    "day": "26",
+    "month": "JUNY",
+    "dateTime": "2027-06-26T17:00:00.000Z",
+    "title": "Agramunt - APLEC",
+    "place": "APLEC · Plaça del Mercadal",
+    "town": "APLEC",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NzJvdWs1ZTk3MXJyZjFzY29wM210bTFnbjEgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-4m7h4p4ke9j90sn3d5r73pphub-google-com-2027-06-26-20-00-00-000-",
+    "day": "26",
+    "month": "JUNY",
+    "dateTime": "2027-06-26T20:00:00.000Z",
+    "title": "Agramunt - APLEC",
+    "place": "APLEC · Plaça del Mercadal",
+    "town": "APLEC",
+    "time": "22.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NG03aDRwNGtlOWo5MHNuM2Q1cjczcHBodWIgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-2t5usng96g9ti6hsv12i0hvr4t-google-com-2027-06-28-20-00-00-000-",
+    "day": "28",
+    "month": "JUNY",
+    "dateTime": "2027-06-28T20:00:00.000Z",
+    "title": "Rubí - BALLETS",
+    "place": "BALLETS · Museu Castell de Rubí",
+    "town": "BALLETS",
+    "time": "22.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MnQ1dXNuZzk2Zzl0aTZoc3YxMmkwaHZyNHQgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  {
+    "id": "calendar-5i3v5si6op3rt66p275oigcju0-google-com-2027-06-29-18-00-00-000-",
+    "day": "29",
+    "month": "JUNY",
+    "dateTime": "2027-06-29T18:00:00.000Z",
+    "title": "Calafell - Ballada",
+    "place": "Ballada · Confraria",
+    "town": "Ballada",
+    "time": "20.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NWkzdjVzaTZvcDNydDY2cDI3NW9pZ2NqdTAgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-06",
+    "monthLabel": "Juny 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
     }
   }
 ]

@@ -275,7 +275,7 @@
     "month": "GEN.",
     "dateTime": "2027-01-24T17:00:00.000Z",
     "title": "Les Preses - CONCERT",
-    "place": "CONCERT · Església",
+    "place": "CONCERT · Església de Sant Pere",
     "town": "CONCERT",
     "time": "18.00 h",
     "type": "Concert",
@@ -311,7 +311,7 @@
     "month": "GEN.",
     "dateTime": "2027-01-31T10:30:00.000Z",
     "title": "Premià de Mar - Ballada",
-    "place": "Ballada",
+    "place": "Ballada · Plaça de l'Ajuntament",
     "town": "Ballada",
     "time": "11.30 h",
     "type": "Sardanes",
@@ -324,14 +324,14 @@
     }
   },
   {
-    "id": "calendar-242qletggtcfie88ilpp960tcp-google-com-2027-01-31-15-00-00-000-",
+    "id": "calendar-242qletggtcfie88ilpp960tcp-google-com-2027-01-31-15-30-00-000-",
     "day": "31",
     "month": "GEN.",
-    "dateTime": "2027-01-31T15:00:00.000Z",
+    "dateTime": "2027-01-31T15:30:00.000Z",
     "title": "La Garriga - Ballada",
     "place": "Ballada · Pavelló Esportiu Municipal Can Noguera",
     "town": "Ballada",
-    "time": "16.00 h",
+    "time": "16.30 h",
     "type": "Sardanes",
     "source": "https://calendar.google.com/calendar/event?eid=MjQycWxldGdndGNmaWU4OGlscHA5NjB0Y3AgbGFsbG9icmVnYXRAZ21haWwuY29t",
     "monthKey": "2027-01",
@@ -527,7 +527,7 @@
     "month": "MARÇ",
     "dateTime": "2027-03-13T09:30:00.000Z",
     "title": "Rubí - Ballada",
-    "place": "Ballada",
+    "place": "Ballada · Plaça Doctor Guardiet",
     "town": "Ballada",
     "time": "10.30 h",
     "type": "Sardanes",
@@ -558,14 +558,14 @@
     }
   },
   {
-    "id": "calendar-61gkmrm6jctp5ju45c8t34nbpk-google-com-2027-03-14-10-00-00-000-",
+    "id": "calendar-61gkmrm6jctp5ju45c8t34nbpk-google-com-2027-03-14-09-30-00-000-",
     "day": "14",
     "month": "MARÇ",
-    "dateTime": "2027-03-14T10:00:00.000Z",
+    "dateTime": "2027-03-14T09:30:00.000Z",
     "title": "Celrà - APLEC",
-    "place": "APLEC",
+    "place": "APLEC · Carrer de la Fàbrica",
     "town": "APLEC",
-    "time": "11.00 h",
+    "time": "10.30 h",
     "type": "Sardanes",
     "source": "https://calendar.google.com/calendar/event?eid=NjFna21ybTZqY3RwNWp1NDVjOHQzNG5icGsgbGFsbG9icmVnYXRAZ21haWwuY29t",
     "monthKey": "2027-03",
@@ -581,7 +581,7 @@
     "month": "MARÇ",
     "dateTime": "2027-03-14T15:00:00.000Z",
     "title": "Celrà - APLEC",
-    "place": "APLEC",
+    "place": "APLEC · Plaça de la Fàbrica",
     "town": "APLEC",
     "time": "16.00 h",
     "type": "Sardanes",
@@ -779,7 +779,7 @@
     "month": "ABR.",
     "dateTime": "2027-04-10T16:30:00.000Z",
     "title": "Artesa de Segre - Ballada",
-    "place": "Ballada",
+    "place": "Ballada · Ajuntament d'Artesa de Segre",
     "town": "Ballada",
     "time": "18.30 h",
     "type": "Sardanes",
@@ -905,7 +905,7 @@
     "month": "ABR.",
     "dateTime": "2027-04-23T17:00:00.000Z",
     "title": "Sant Cugat del Vallés - Ballada",
-    "place": "Ballada · Plaça d'Octavià",
+    "place": "Ballada · Plaça de l'Om",
     "town": "Ballada",
     "time": "19.00 h",
     "type": "Sardanes",
@@ -1013,7 +1013,7 @@
     "month": "MAIG",
     "dateTime": "2027-05-01T19:30:00.000Z",
     "title": "Santa Perpètua de Mogoda - Ballada",
-    "place": "Ballada",
+    "place": "Ballada · La Casa De La Plaça De L'Esglesia",
     "town": "Ballada",
     "time": "21.30 h",
     "type": "Sardanes",
@@ -1278,21 +1278,21 @@
     }
   },
   {
-    "id": "calendar-2o9afp75sjc67b4b2b9shr4760-google-com-2027-05-29-17-00-00-000-",
+    "id": "calendar-2o9afp75sjc67b4b2b9shr4760-google-com-2027-05-29-16-30-00-000-",
     "day": "29",
     "month": "MAIG",
-    "dateTime": "2027-05-29T17:00:00.000Z",
-    "title": "Montroig del Camp - APLEC",
-    "place": "APLEC",
-    "town": "APLEC",
-    "time": "19.00 h",
+    "dateTime": "2027-05-29T16:30:00.000Z",
+    "title": "Mont-Roig del Camp - APLEC",
+    "place": "Roig del Camp - APLEC · Parc Maria Mortori",
+    "town": "Roig del Camp - APLEC",
+    "time": "18.30 h",
     "type": "Sardanes",
     "source": "https://calendar.google.com/calendar/event?eid=Mm85YWZwNzVzamM2N2I0YjJiOXNocjQ3NjAgbGFsbG9icmVnYXRAZ21haWwuY29t",
     "monthKey": "2027-05",
     "monthLabel": "Maig 2027",
     "mapPosition": {
-      "left": "54.48%",
-      "top": "51.35%"
+      "left": "0%",
+      "top": "0%"
     }
   },
   {
@@ -1671,6 +1671,870 @@
     "mapPosition": {
       "left": "49.21%",
       "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-73so9amnb8uo9polnl8hd2igu9-google-com-2027-07-03-19-30-00-000-",
+    "day": "03",
+    "month": "JUL.",
+    "dateTime": "2027-07-03T19:30:00.000Z",
+    "title": "Llavaneres - APLEC",
+    "place": "APLEC · Pati del Casal",
+    "town": "APLEC",
+    "time": "21.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NzNzbzlhbW5iOHVvOXBvbG5sOGhkMmlndTkgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-0nan0h1405jdvqg7e02gjkqssu-google-com-2027-07-04-17-00-00-000-",
+    "day": "04",
+    "month": "JUL.",
+    "dateTime": "2027-07-04T17:00:00.000Z",
+    "title": "El Vendrell - Ballada",
+    "place": "Ballada · La Rambla",
+    "town": "Ballada",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MG5hbjBoMTQwNWpkdnFnN2UwMmdqa3Fzc3UgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-26llqn462sv8lhrlgl79j42632-google-com-2027-07-05-18-30-00-000-",
+    "day": "05",
+    "month": "JUL.",
+    "dateTime": "2027-07-05T18:30:00.000Z",
+    "title": "Terrassa - BALLETS",
+    "place": "BALLETS · Plaça del Rector Homs",
+    "town": "BALLETS",
+    "time": "20.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MjZsbHFuNDYyc3Y4bGhybGdsNzlqNDI2MzIgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  {
+    "id": "calendar-7o05b5uo6vdln91um57se24jdo-google-com-2027-07-06-19-00-00-000-",
+    "day": "06",
+    "month": "JUL.",
+    "dateTime": "2027-07-06T19:00:00.000Z",
+    "title": "Palau Solità i Plegamans - Ballada",
+    "place": "Ballada · Plaça de la Vila",
+    "town": "Ballada",
+    "time": "21.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N28wNWI1dW82dmRsbjkxdW01N3NlMjRqZG8gbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-7q085ri387kc5d8rn1nfpph4va-google-com-2027-07-08-19-30-00-000-",
+    "day": "08",
+    "month": "JUL.",
+    "dateTime": "2027-07-08T19:30:00.000Z",
+    "title": "Castellar del Vallès - Ballada",
+    "place": "Ballada · Plaça del Mercat",
+    "town": "Ballada",
+    "time": "21.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N3EwODVyaTM4N2tjNWQ4cm4xbmZwcGg0dmEgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-2jk5ov014n52mirbtlv4baqm6m-google-com-2027-07-09-19-00-00-000-",
+    "day": "09",
+    "month": "JUL.",
+    "dateTime": "2027-07-09T19:00:00.000Z",
+    "title": "La Garrotxa - Ballada",
+    "place": "Ballada",
+    "town": "Ballada",
+    "time": "21.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MmprNW92MDE0bjUybWlyYnRsdjRiYXFtNm0gbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-6ab0jilv4p51ogkujkh8f6l4is-google-com-2027-07-10-17-00-00-000-",
+    "day": "10",
+    "month": "JUL.",
+    "dateTime": "2027-07-10T17:00:00.000Z",
+    "title": "Centelles - Ballada",
+    "place": "Ballada · Pla del Mestre",
+    "town": "Ballada",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NmFiMGppbHY0cDUxb2drdWpraDhmNmw0aXMgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-2b7u73i3tjf2efic8ccjls7ufb-google-com-2027-07-10-19-30-00-000-",
+    "day": "10",
+    "month": "JUL.",
+    "dateTime": "2027-07-10T19:30:00.000Z",
+    "title": "Vic - Concurs de Colles",
+    "place": "Concurs de Colles · Plaça Major",
+    "town": "Concurs de Colles",
+    "time": "21.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MmI3dTczaTN0amYyZWZpYzhjY2psczd1ZmIgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "58.13%",
+      "top": "40.28%"
+    }
+  },
+  {
+    "id": "calendar-1jn51ad0e92nmmv38vaq1obgfm-google-com-2027-07-11-17-30-00-000-",
+    "day": "11",
+    "month": "JUL.",
+    "dateTime": "2027-07-11T17:30:00.000Z",
+    "title": "Calella - Ballada",
+    "place": "Ballada · passeig Puigvert",
+    "town": "Ballada",
+    "time": "19.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MWpuNTFhZDBlOTJubW12Mzh2YXExb2JnZm0gbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-28m8mbh4spl9qr7v2o3spe5hmn-google-com-2027-07-12-17-00-00-000-",
+    "day": "12",
+    "month": "JUL.",
+    "dateTime": "2027-07-12T17:00:00.000Z",
+    "title": "Esparreguera - Ballada",
+    "place": "Ballada · Carrer dels Arbres",
+    "town": "Ballada",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MjhtOG1iaDRzcGw5cXI3djJvM3NwZTVobW4gbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-7miusaq8lsrunqr79lkpmpr510-google-com-2027-07-12-19-30-00-000-",
+    "day": "12",
+    "month": "JUL.",
+    "dateTime": "2027-07-12T19:30:00.000Z",
+    "title": "Olesa de Montserrat - Ballada",
+    "place": "Ballada · Plaça Sardana",
+    "town": "Ballada",
+    "time": "21.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N21pdXNhcThsc3J1bnFyNzlsa3BtcHI1MTAgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-1r2gtgjh7fqj3c0cspeoh2vaf2-google-com-2027-07-14-19-30-00-000-",
+    "day": "14",
+    "month": "JUL.",
+    "dateTime": "2027-07-14T19:30:00.000Z",
+    "title": "Matadepera - Ballada",
+    "place": "Ballada · Casal de Cultura de Matadepera",
+    "town": "Ballada",
+    "time": "21.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MXIyZ3Rnamg3ZnFqM2MwY3NwZW9oMnZhZjIgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-0ffv8ammoga23phbd4bsl7i5mq-google-com-2027-07-15-17-00-00-000-",
+    "day": "15",
+    "month": "JUL.",
+    "dateTime": "2027-07-15T17:00:00.000Z",
+    "title": "Barcelona - Ballada",
+    "place": "Ballada · Avinguda de la Catedral",
+    "town": "Ballada",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MGZmdjhhbW1vZ2EyM3BoYmQ0YnNsN2k1bXEgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-5quc35a6a7pu52n7rntu489q3h-google-com-2027-07-16-19-00-00-000-",
+    "day": "16",
+    "month": "JUL.",
+    "dateTime": "2027-07-16T19:00:00.000Z",
+    "title": "Manlleu - APLEC",
+    "place": "APLEC · Can Puget - Casa de Cultura",
+    "town": "APLEC",
+    "time": "21.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NXF1YzM1YTZhN3B1NTJuN3JudHU0ODlxM2ggbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-7d2gc8fpsh15l8hk9ntpp0184q-google-com-2027-07-18-17-30-00-000-",
+    "day": "18",
+    "month": "JUL.",
+    "dateTime": "2027-07-18T17:30:00.000Z",
+    "title": "Cervera - Ballada",
+    "place": "Ballada",
+    "town": "Ballada",
+    "time": "19.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N2QyZ2M4ZnBzaDE1bDhoazludHBwMDE4NHEgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-55m553bdhdl9kdqpi86cb7p9qh-google-com-2027-07-20-19-00-00-000-",
+    "day": "20",
+    "month": "JUL.",
+    "dateTime": "2027-07-20T19:00:00.000Z",
+    "title": "Terrassa - Ballada",
+    "place": "Ballada · Plaça Vella",
+    "town": "Ballada",
+    "time": "21.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NTVtNTUzYmRoZGw5a2RxcGk4NmNiN3A5cWggbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-6du8eijtnmc59n6acf412toape-google-com-2027-07-22-17-00-00-000-",
+    "day": "22",
+    "month": "JUL.",
+    "dateTime": "2027-07-22T17:00:00.000Z",
+    "title": "Barcelona - Ballada",
+    "place": "Ballada · Avinguda de la Catedral",
+    "town": "Ballada",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NmR1OGVpanRubWM1OW42YWNmNDEydG9hcGUgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-5ekf5mscupivlll66vg3va972e-google-com-2027-07-22-20-00-00-000-",
+    "day": "22",
+    "month": "JUL.",
+    "dateTime": "2027-07-22T20:00:00.000Z",
+    "title": "Vilassar de Mar - Ballada",
+    "place": "Ballada · Plaça de l'Ajuntament",
+    "town": "Ballada",
+    "time": "22.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NWVrZjVtc2N1cGl2bGxsNjZ2ZzN2YTk3MmUgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-04t4u7f4fvrfj7bkcc84s3njha-google-com-2027-07-24-08-00-00-000-",
+    "day": "24",
+    "month": "JUL.",
+    "dateTime": "2027-07-24T08:00:00.000Z",
+    "title": "Céret - APLEC",
+    "place": "APLEC · Place de la République",
+    "town": "APLEC",
+    "time": "10.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MDR0NHU3ZjRmdnJmajdia2NjODRzM25qaGEgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-5vugo4ftirpv2c5ru8cph2nip7-google-com-2027-07-24-18-30-00-000-",
+    "day": "24",
+    "month": "JUL.",
+    "dateTime": "2027-07-24T18:30:00.000Z",
+    "title": "Céret - Concurs de Colles",
+    "place": "Concurs de Colles · \"Plaça de bous\" de Céret",
+    "town": "Concurs de Colles",
+    "time": "20.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NXZ1Z280ZnRpcnB2MmM1cnU4Y3BoMm5pcDcgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "58.13%",
+      "top": "40.28%"
+    }
+  },
+  {
+    "id": "calendar-03fhe041r2sdes8eg1i6561m90-google-com-2027-07-25-08-30-00-000-",
+    "day": "25",
+    "month": "JUL.",
+    "dateTime": "2027-07-25T08:30:00.000Z",
+    "title": "Céret - Ballada",
+    "place": "Ballada · \"Sur les Boulevards\" de Céret",
+    "town": "Ballada",
+    "time": "10.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MDNmaGUwNDFyMnNkZXM4ZWcxaTY1NjFtOTAgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-6rjq1go9ftdvc4ngdmm05pj4rk-google-com-2027-07-25-19-00-00-000-",
+    "day": "25",
+    "month": "JUL.",
+    "dateTime": "2027-07-25T19:00:00.000Z",
+    "title": "Céret - CONCERT",
+    "place": "CONCERT · Place de l'Église",
+    "town": "CONCERT",
+    "time": "21.00 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=NnJqcTFnbzlmdGR2YzRuZ2RtbTA1cGo0cmsgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "52.16%",
+      "top": "55.98%"
+    }
+  },
+  {
+    "id": "calendar-7irp6gauhn6rmgk0m8mv4vkmq4-google-com-2027-07-27-21-45-00-000-",
+    "day": "27",
+    "month": "JUL.",
+    "dateTime": "2027-07-27T21:45:00.000Z",
+    "title": "Mataró - APLEC",
+    "place": "APLEC · Plaça de Santa Anna",
+    "town": "APLEC",
+    "time": "23.45 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N2lycDZnYXVobjZybWdrMG04bXY0dmttcTQgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-3gido05226mg7p7n86gfus67kl-google-com-2027-07-29-17-00-00-000-",
+    "day": "29",
+    "month": "JUL.",
+    "dateTime": "2027-07-29T17:00:00.000Z",
+    "title": "Riudoms - Ballada",
+    "place": "Ballada · \"Ermita de Sant Antoni\" de Riudoms",
+    "town": "Ballada",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=M2dpZG8wNTIyNm1nN3A3bjg2Z2Z1czY3a2wgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-080s9cc8oflg96suof76ff4v0h-google-com-2027-07-31-15-00-00-000-",
+    "day": "31",
+    "month": "JUL.",
+    "dateTime": "2027-07-31T15:00:00.000Z",
+    "title": "Ribes de Freser - Ballada",
+    "place": "Ballada · Plaça del Mercat",
+    "town": "Ballada",
+    "time": "17.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MDgwczljYzhvZmxnOTZzdW9mNzZmZjR2MGggbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-05b26g7atvlppp1kn5n9osc5ol-google-com-2027-07-31-18-30-00-000-",
+    "day": "31",
+    "month": "JUL.",
+    "dateTime": "2027-07-31T18:30:00.000Z",
+    "title": "Tona - Ballada",
+    "place": "Ballada · Plaça Major",
+    "town": "Ballada",
+    "time": "20.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MDViMjZnN2F0dmxwcHAxa241bjlvc2M1b2wgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-07",
+    "monthLabel": "Juliol 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-4b75vqhnc09tq3ikmsejfbpu87-google-com-2027-08-01-08-00-00-000-",
+    "day": "01",
+    "month": "AG.",
+    "dateTime": "2027-08-01T08:00:00.000Z",
+    "title": "Cabrera de Mar - Ballada",
+    "place": "Ballada · Ajuntament de Cabrera de Mar",
+    "town": "Ballada",
+    "time": "10.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NGI3NXZxaG5jMDl0cTNpa21zZWpmYnB1ODcgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-7g9h8t7ra4vfff8gn76f0vv93i-google-com-2027-08-01-16-30-00-000-",
+    "day": "01",
+    "month": "AG.",
+    "dateTime": "2027-08-01T16:30:00.000Z",
+    "title": "Moià - APLEC",
+    "place": "APLEC",
+    "town": "APLEC",
+    "time": "18.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N2c5aDh0N3JhNHZmZmY4Z243NmYwdnY5M2kgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-6cma7n1vlnt93n1sebu9bq96nm-google-com-2027-08-05-16-00-00-000-",
+    "day": "05",
+    "month": "AG.",
+    "dateTime": "2027-08-05T16:00:00.000Z",
+    "title": "Castelló d'Empúries - Ballada",
+    "place": "Ballada · Pati del Palau dels Comtes",
+    "town": "Ballada",
+    "time": "18.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NmNtYTduMXZsbnQ5M24xc2VidTlicTk2bm0gbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-6kc4fcti3od1qnlbs225ajfp2f-google-com-2027-08-06-19-30-00-000-",
+    "day": "06",
+    "month": "AG.",
+    "dateTime": "2027-08-06T19:30:00.000Z",
+    "title": "Premià de Mar - Ballada",
+    "place": "Ballada · Plaça de l'Ajuntament",
+    "town": "Ballada",
+    "time": "21.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NmtjNGZjdGkzb2QxcW5sYnMyMjVhamZwMmYgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-3amb0qd8hvaqid368gbepmp8s6-google-com-2027-08-08-14-00-00-000-",
+    "day": "08",
+    "month": "AG.",
+    "dateTime": "2027-08-08T14:00:00.000Z",
+    "title": "Sant Feliu de Pallerols - APLEC",
+    "place": "APLEC · Arbres d'en Casals",
+    "town": "APLEC",
+    "time": "16.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=M2FtYjBxZDhodmFxaWQzNjhnYmVwbXA4czYgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-30edoorm8s2ibai79q10s1jkr9-google-com-2027-08-10-16-00-00-000-",
+    "day": "10",
+    "month": "AG.",
+    "dateTime": "2027-08-10T16:00:00.000Z",
+    "title": "Sant Llorenç Savall - Ballada",
+    "place": "Ballada · Sant Llorenç Savall",
+    "town": "Ballada",
+    "time": "18.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MzBlZG9vcm04czJpYmFpNzlxMTBzMWprcjkgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-4r432gevtijc3r5jgmh96ck20n-google-com-2027-08-14-19-30-00-000-",
+    "day": "14",
+    "month": "AG.",
+    "dateTime": "2027-08-14T19:30:00.000Z",
+    "title": "Santa Coloma de Queralt - CONCERT CORAL",
+    "place": "CONCERT CORAL",
+    "town": "CONCERT CORAL",
+    "time": "21.30 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=NHI0MzJnZXZ0aWpjM3I1amdtaDk2Y2syMG4gbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  {
+    "id": "calendar-3ro41e2ntnit6gl2b10jht4lc9-google-com-2027-08-15-09-15-00-000-",
+    "day": "15",
+    "month": "AG.",
+    "dateTime": "2027-08-15T09:15:00.000Z",
+    "title": "La Bisbal d'Empordà - Seguici",
+    "place": "Seguici · Ajuntament de la Bisbal d'Empordà",
+    "town": "Seguici",
+    "time": "11.15 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=M3JvNDFlMm50bml0NmdsMmIxMGpodDRsYzkgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "43.97%",
+      "top": "65.89%"
+    }
+  },
+  {
+    "id": "calendar-23p60vo5hqfeqv1njqgpkgari8-google-com-2027-08-15-16-30-00-000-",
+    "day": "15",
+    "month": "AG.",
+    "dateTime": "2027-08-15T16:30:00.000Z",
+    "title": "La Bisbal d'Empordà - CONCERT",
+    "place": "CONCERT · MURALLA PATI ARMES CASTELL",
+    "town": "CONCERT",
+    "time": "18.30 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=MjNwNjB2bzVocWZlcXYxbmpxZ3BrZ2FyaTggbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "52.16%",
+      "top": "55.98%"
+    }
+  },
+  {
+    "id": "calendar-0e2pn04i2244btmmpqgn623nut-google-com-2027-08-15-20-30-00-000-",
+    "day": "15",
+    "month": "AG.",
+    "dateTime": "2027-08-15T20:30:00.000Z",
+    "title": "La Bisbal d'Empordà - Ballada",
+    "place": "Ballada",
+    "town": "Ballada",
+    "time": "22.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MGUycG4wNGkyMjQ0YnRtbXBxZ242MjNudXQgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-5bt0qaj4qpqi9uv8a1q7g21qpl-google-com-2027-08-16-18-00-00-000-",
+    "day": "16",
+    "month": "AG.",
+    "dateTime": "2027-08-16T18:00:00.000Z",
+    "title": "Arenys de Mar - Dansa",
+    "place": "Dansa · Riera d'Arenys",
+    "town": "Dansa",
+    "time": "20.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NWJ0MHFhajRxcHFpOXV2OGExcTdnMjFxcGwgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "66.12%",
+      "top": "51.49%"
+    }
+  },
+  {
+    "id": "calendar-3obdbmee71cdjdqrq47j7mse7p-google-com-2027-08-21-14-30-00-000-",
+    "day": "21",
+    "month": "AG.",
+    "dateTime": "2027-08-21T14:30:00.000Z",
+    "title": "Ripoll - Ballada",
+    "place": "Ballada · Passeig de Ragull",
+    "town": "Ballada",
+    "time": "16.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=M29iZGJtZWU3MWNkamRxcnE0N2o3bXNlN3AgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-7eg50p66ivtg2nmtt8je2jp7qg-google-com-2027-08-21-20-00-00-000-",
+    "day": "21",
+    "month": "AG.",
+    "dateTime": "2027-08-21T20:00:00.000Z",
+    "title": "Caldes de Malavella - Ballada",
+    "place": "Ballada · Plaça Mas Ros",
+    "town": "Ballada",
+    "time": "22.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=N2VnNTBwNjZpdnRnMm5tdHQ4amUyanA3cWcgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-6nfn27pjclioaneverr7i4rhg8-google-com-2027-08-22-17-30-00-000-",
+    "day": "22",
+    "month": "AG.",
+    "dateTime": "2027-08-22T17:30:00.000Z",
+    "title": "Sant Pol de Mar - Ballada",
+    "place": "Ballada · Avinguda Doctor Furest",
+    "town": "Ballada",
+    "time": "19.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=Nm5mbjI3cGpjbGlvYW5ldmVycjdpNHJoZzggbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-60cdok94athje8obl1ov9ra64k-google-com-2027-08-23-15-00-00-000-",
+    "day": "23",
+    "month": "AG.",
+    "dateTime": "2027-08-23T15:00:00.000Z",
+    "title": "Navàs - APLEC",
+    "place": "APLEC · Plaça de l'Ajuntament",
+    "town": "APLEC",
+    "time": "17.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NjBjZG9rOTRhdGhqZThvYmwxb3Y5cmE2NGsgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "54.48%",
+      "top": "51.35%"
+    }
+  },
+  {
+    "id": "calendar-0gk9s1trui2d5l01s53c3at8di-google-com-2027-08-24-08-30-00-000-",
+    "day": "24",
+    "month": "AG.",
+    "dateTime": "2027-08-24T08:30:00.000Z",
+    "title": "Roda de Berà - Processó",
+    "place": "Processó · Ajuntament de Roda de Berà",
+    "town": "Processó",
+    "time": "10.30 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=MGdrOXMxdHJ1aTJkNWwwMXM1M2MzYXQ4ZGkgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "57.12%",
+      "top": "33.37%"
+    }
+  },
+  {
+    "id": "calendar-1ac4qnm5v9flcp7vi5un4su9hl-google-com-2027-08-24-11-00-00-000-",
+    "day": "24",
+    "month": "AG.",
+    "dateTime": "2027-08-24T11:00:00.000Z",
+    "title": "Roda de Berà - CONCERT",
+    "place": "CONCERT · Plaça dels Pins",
+    "town": "CONCERT",
+    "time": "13.00 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=MWFjNHFubTV2OWZsY3A3dmk1dW40c3U5aGwgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "52.16%",
+      "top": "55.98%"
+    }
+  },
+  {
+    "id": "calendar-3o9nrduk7dp5q2ljug70c3u694-google-com-2027-08-24-16-00-00-000-",
+    "day": "24",
+    "month": "AG.",
+    "dateTime": "2027-08-24T16:00:00.000Z",
+    "title": "Roda de Berà - Ballada",
+    "place": "Ballada · Ajuntament de Roda de Berà",
+    "town": "Ballada",
+    "time": "18.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=M285bnJkdWs3ZHA1cTJsanVnNzBjM3U2OTQgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-3laevkb0jq8fo5qirc47dhtffc-google-com-2027-08-27-20-00-00-000-",
+    "day": "27",
+    "month": "AG.",
+    "dateTime": "2027-08-27T20:00:00.000Z",
+    "title": "Llagostera - Ballada",
+    "place": "Ballada · Plaça Catalunya",
+    "town": "Ballada",
+    "time": "22.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=M2xhZXZrYjBqcThmbzVxaXJjNDdkaHRmZmMgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-6jdpc5dhec5vr3p4l085d75prc-google-com-2027-08-28-19-00-00-000-",
+    "day": "28",
+    "month": "AG.",
+    "dateTime": "2027-08-28T19:00:00.000Z",
+    "title": "Vidreres - Ballada",
+    "place": "Ballada · Plaça de Lluís Companys",
+    "town": "Ballada",
+    "time": "21.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NmpkcGM1ZGhlYzV2cjNwNGwwODVkNzVwcmMgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-6p3li8rtja3lfj8h68f9jlvq9h-google-com-2027-08-29-17-00-00-000-",
+    "day": "29",
+    "month": "AG.",
+    "dateTime": "2027-08-29T17:00:00.000Z",
+    "title": "El Vendrell - Ballada",
+    "place": "Ballada · La Rambla",
+    "town": "Ballada",
+    "time": "19.00 h",
+    "type": "Sardanes",
+    "source": "https://calendar.google.com/calendar/event?eid=NnAzbGk4cnRqYTNsZmo4aDY4ZjlqbHZxOWggbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-08",
+    "monthLabel": "Agost 2027",
+    "mapPosition": {
+      "left": "49.21%",
+      "top": "22.16%"
+    }
+  },
+  {
+    "id": "calendar-3pk12v60k40ocphbfp6sjgv70d-google-com-2027-09-03-16-00-00-000-",
+    "day": "03",
+    "month": "SET.",
+    "dateTime": "2027-09-03T16:00:00.000Z",
+    "title": "Cabrera de Mar - CONCERT",
+    "place": "CONCERT · Cal Conde",
+    "town": "CONCERT",
+    "time": "18.00 h",
+    "type": "Concert",
+    "source": "https://calendar.google.com/calendar/event?eid=M3BrMTJ2NjBrNDBvY3BoYmZwNnNqZ3Y3MGQgbGFsbG9icmVnYXRAZ21haWwuY29t",
+    "monthKey": "2027-09",
+    "monthLabel": "Setembre 2027",
+    "mapPosition": {
+      "left": "52.16%",
+      "top": "55.98%"
     }
   }
 ]

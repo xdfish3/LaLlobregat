@@ -3218,5 +3218,22 @@
   "Ballada (APLEC), Catalunya": null,
   "Ballada (APLEC)": null,
   "BALLETS, Catalunya": null,
-  "BALLETS": null
+  "BALLETS": null,
+  "Parc Maria Mortori": null,
+  "Roig del Camp - APLEC, Catalunya": null,
+  "Roig del Camp - APLEC": null,
+  "Plaça Major, 08500 Vic, Barcelona, Espanya": {
+    "lat": 41.9304079,
+    "lon": 2.2538173
+  },
+  "CONCERT CORAL, Catalunya": null,
+  "CONCERT CORAL": null,
+  "Seguici, Catalunya": {
+    "lat": 41.1965785,
+    "lon": 1.6353417
+  },
+  "Processó, Catalunya": {
+    "lat": 42.1376495,
+    "lon": 2.2282681
+  }
 }
